@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+        /* style for background */
+            background-color: #FCF5EE;
+            font-family: 'Poppins';
+            color: #000000;
+            text-align: center;
+            margin: 20px;
+        }
+        h1{
+        /* title font */
+            font-family: baloo 2;
+        }
+        button {
+        /* button style */
+            background-color: #FFC4C4;
+            color: white;
+        }
+        #form{
+        /* main div style */
+            background-color: #fff0f6;
+            border: 2px solid #f090c9;
+            border-radius: 15px;
+            padding: 20px;
+            width: 700px;
+            margin: 0 auto;
+        }
+        #grades{
+        /* grades input div style */
+            background-color: rgb(211, 175, 138);
+            border: 2px solid #664617;
+            border-radius: 15px;
+            padding: 20px;
+            width: 350px;
+            margin: 0 auto;
+        }
+        #sum {
+        /* summary div style */
+            background-color: rgb(211, 175, 138);
+            border: 2px solid #664617;
+            border-radius: 15px;
+            padding: 20px;
+            width: 350px;
+            margin: 0 auto;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="form">
+    <h1>Student Grade Calculator</h1>
+
+    <br>
+
+        <label for="first_name">Enter Your First Name:</label>
+        <br>
+        <input type="text" id="first_name" name="fn">
+        <!-- input field for student's first name -->
+        <br><br>
+
+        <label for="last_name">Enter Your Last Name:</label>
+        <br>
+        <input type="text" id="last_name" name="ln">
+        <!-- input field for student's last name -->
+
+        <br><br><br>
+
+        <div id="grades">
+            <p>Enter Your Grades</p>
+        <label for="math">Math Score: </label>
+        <br>
+        <input type="number" id="math" name="math" min="0" max="100">
+        <!-- input field for math grade -->
+
+        <br><br>
+
+        <label for="sci">Science Score: </label>
+        <br>
+        <input type="number" id="sci" name="sci" min="0" max="100">
+        <!-- input field for science grade -->
+
+        <br><br>
+
+        <label for="eng">English Score: </label>
+        <br>
+        <input type="number" id="eng" name="eng" min="0" max="100">
+        <!-- input field for english grade -->
+
+        <br><br>
+
+        <label for="fil">Filipino Score: </label>
+        <br>
+        <input type="number" id="fil" name="fil" min="0" max="100">
+        <!-- input field for filipino grade -->
+
+        <br><br>
+
+        <label for="ict">ICT Score: </label>
+        <br>
+        <input type="number" id="ict" name="ict" min="0" max="100">
+        <!-- input field for ict grade -->
+
+        <br><br>
+
+        <label for="pe">PE Score: </label>
+        <br>
+        <input type="number" id="pe" name="pe" min="0" max="100">
+        <!-- input field for pe grade -->
+         
+        <br><br>
+
+        <button py-click="general_weighted_average">Calculate GWA</button>
+        <!-- button to calculate the general weighted average -->
+        </div>
+
+        <br><br>
+
+        <!-- summary div of outputs -->
+        <div id="sum"> SUMMARY
+        <div id="student_info"></div>
+        <div id="summary"></div>
+        <div id="output"></div>
+        </div>
+    </div>
+
+
+    <script type="py" src="main.py"></script>
+    <!-- to link html to python file -->
+    
+</body>
+</html>
